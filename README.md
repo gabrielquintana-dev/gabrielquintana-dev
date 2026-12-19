@@ -4,7 +4,7 @@ Egresado del INCES en Secretariado Administrativo, con experiencia práctica en 
 
 ## Proyectos
 
-- **[Control de Inventario](https://github.com/gaboquintana5-jpg/control-inventario)**: aplicación web de gestión de inventario con alertas de bajo stock, historial y exportación a Excel (HTML, CSS y JavaScript). [Ver demo](https://gaboquintana5-jpg.github.io/control-inventario/)
+- **[Control de Inventario](https://github.com/gabrielquintana-dev/control-inventario)**: aplicación web de gestión de inventario con alertas de bajo stock, historial y exportación a Excel (HTML, CSS y JavaScript). [Ver demo](https://gabrielquintana-dev.github.io/control-inventario/)
 
 ## Certificaciones
 
@@ -18,5 +18,3 @@ Python, JavaScript, HTML y CSS. También estoy mejorando mi inglés.
 ## Busco
 
 Una oportunidad de trabajo remoto en el área administrativa o de apoyo, con interés en crecer hacia la tecnología.
-
-<!-- Cuando tengas tu URL personalizada de LinkedIn, agrega aquí una línea: **LinkedIn:** [mi perfil](tu-enlace) -->
